@@ -424,22 +424,117 @@ header h1 span {
 .faixa .fa-paw {
     font-size: 20px;
 }
-
 .sobre {
-    padding: 10px 8% 30px;
+    position: relative;
+    min-height: 550px;
+    padding: 70px 8%;
     scroll-margin-top: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #0b0b0c;
+    border-top: 2px solid #3a0808;
+    border-bottom: 2px solid #3a0808;
+}
+
+.sobre::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url('imagens/fundadadora.png');
+    background-size: cover;
+    background-position: 20% 15%; 
+    filter: grayscale(100%) contrast(180%) brightness(45%) sepia(20%);
+    opacity: 0.45;
+    z-index: 0;
+}
+
+.sobre::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle, transparent 30%, rgba(0, 0, 0, 0.92) 95%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.sobre .titulo-secao {
+    position: relative;
+    z-index: 1;
+    color: #e0e0e0;
+    text-align: center;
+    font-family: Georgia, "Palatino Linotype", serif;
+    letter-spacing: 0.08em;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
 }
 
 .sobre-texto {
+    position: relative;
+    z-index: 1;
     max-width: 760px;
-    margin: 20px auto 0;
-    font-size: 16px;
-    line-height: 1.7;
+    margin: 25px auto 0;
+    padding: 34px;
+    font-family: Georgia, "Palatino Linotype", serif;
+    font-size: 17px;
+    line-height: 1.8;
     text-align: center;
+    color: #e0e0e0;
+    background: rgba(15, 15, 18, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.8), inset 0 0 30px rgba(120, 10, 10, 0.12);
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
 }
 
 .sobre-texto p {
-    margin-bottom: 14px;
+    margin-bottom: 16px;
+}
+
+.sobre-texto .missao {
+    margin-top: 22px;
+    font-size: 18px;
+}
+
+.sobre-texto .bencao {
+    margin: 22px 0 0;
+    font-style: italic;
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: #c9182b;
+    text-shadow: 0 0 10px rgba(201, 24, 43, 0.5);
+}
+
+.realce {
+    color: #c9182b;
+    font-weight: 700;
+    animation: latejar 4s ease-in-out infinite;
+}
+
+@keyframes latejar {
+    0%, 100% { text-shadow: 0 0 0 rgba(201, 24, 43, 0); }
+    50%      { text-shadow: 0 0 10px rgba(201, 24, 43, 0.9); }
+}
+
+@media (max-width: 800px) {
+    .sobre {
+        min-height: 0;
+        padding: 50px 5%;
+    }
+
+    .sobre::before {
+        background-position: 30% 10%;
+    }
+
+    .sobre-texto {
+        padding: 22px 18px;
+        font-size: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .realce { animation: none; }
 }
 
 .contato {
