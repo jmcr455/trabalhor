@@ -560,3 +560,20 @@ header h1 span {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 32px;
+    background-color: var(--preto);
+    color: #ffffff;
+    border-top: 3px solid var(--vermelho);
+    font-size: 14px;
+    text-align: center;
+}
+
+footer i {
+    color: var(--vermelho);
+}
