@@ -656,6 +656,82 @@ header h1 span {
     }
 }
 
+/* ESTILIZAÇÃO DOS ANIMAIS */
+
+/* Organização de cada categoria */
+.animais-categoria {
+    padding: 30px 8%;
+    scroll-margin-top: 20px;
+}
+
+/* Grade dos animais */
+.lista-animais {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 24px;
+}
+
+/* Card individual */
+.animal-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+/* Fotografia do animal */
+.animal-card img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+/* Nome do animal */
+.animal-card h3 {
+    margin: 14px 0 8px;
+    font-size: 20px;
+}
+
+/* Informações do animal */
+.animal-card p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* Botão de adoção */
+.animal-card a {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 20px;
+    background-color: var(--vermelho);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.animal-card a:hover {
+    background-color: #a91e1e;
+}
+
+/* Adaptação para telas menores */
+@media (max-width: 800px) {
+    .lista-animais {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .lista-animais {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Rodapé */
 footer {
     display: flex;
     align-items: center;
