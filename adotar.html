@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitação de Adoção - LarDocePata</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Cabeçalho seguindo o padrão das demais páginas do site -->
+    <header>
+        <h1><i class="fa-solid fa-paw"></i> Lar<span>DocePata</span></h1>
+
+        <nav id="menutopo">
+            <ul>
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Início</a></li>
+                <li><a href="index.html#categorias"><i class="fa-solid fa-paw"></i> Categorias</a></li>
+                <li><a href="index.html#sobre"><i class="fa-solid fa-file-lines"></i> Sobre</a></li>
+                <li><a href="index.html#contato"><i class="fa-solid fa-envelope"></i> Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina">
+        <section class="formulario-adocao">
+            <h2 class="titulo-secao">
+                <i class="fa-solid fa-heart"></i>
+                Solicitação de adoção
+            </h2>
+            <p class="subtitulo">Preencha seus dados para continuar com o processo de adoção.</p>
+
+            <form id="formAdocao" novalidate>
+                <div class="campo-adocao campo-animal">
+                    <label for="animalEscolhido">Animal escolhido</label>
+                    <input type="text" id="animalEscolhido" name="animal" readonly required>
+                    <small id="avisoAnimal" class="mensagem-campo" aria-live="polite"></small>
+                </div>
+
+                <div class="campo-adocao">
+                    <label for="nomeCompleto">Nome completo</label>
+                    <input type="text" id="nomeCompleto" name="nome" placeholder="Digite seu nome completo" autocomplete="name" required>
+                    <small class="mensagem-campo"></small>
+                </div>
+
+                <div class="grade-campos-adocao">
+                    <div class="campo-adocao">
+                        <label for="cpf">CPF</label>
+                        <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" inputmode="numeric" maxlength="14" autocomplete="off" required>
+                        <small class="mensagem-campo"></small>
+                    </div>
+
+                    <div class="campo-adocao">
+                        <label for="dataNascimento">Data de nascimento</label>
+                        <input type="date" id="dataNascimento" name="dataNascimento" autocomplete="bday" required>
+                        <small class="mensagem-campo"></small>
+                    </div>
+                </div>
+
+                <div class="grade-campos-adocao">
+                    <div class="campo-adocao">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+                        <small class="mensagem-campo"></small>
+                    </div>
+
+                    <div class="campo-adocao">
+                        <label for="telefone">Telefone/WhatsApp</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" inputmode="tel" autocomplete="tel" required>
+                        <small class="mensagem-campo"></small>
+                    </div>
+                </div>
+
+                <p class="aviso-formulario">Todos os campos são obrigatórios. Esta é uma demonstração do formulário; os dados não serão enviados nem armazenados.</p>
+
+                <button type="submit" class="btn-enviar-adocao">
+                    <i class="fa-solid fa-paper-plane"></i> Enviar solicitação
+                </button>
+            </form>
+        </section>
+
+        <div class="faixa">
+            <i class="fa-regular fa-heart"></i>
+            <strong>Adotar é um ato de amor!</strong>
+            <span>Juntos podemos construir um mundo melhor para eles.</span>
+            <i class="fa-solid fa-paw"></i>
+        </div>
+    </main>
+
+    <footer>
+        <i class="fa-solid fa-paw"></i>
+        <a>© 2026 LarDocePata. Todos os direitos reservados.</a>
+    </footer>
+
+    <script src="adotar.js"></script>
+</body>
+</html>
